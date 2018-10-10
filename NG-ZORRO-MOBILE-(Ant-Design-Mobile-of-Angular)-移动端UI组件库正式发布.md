@@ -19,6 +19,7 @@ npm地址:  [NPM - Ant Design Mobile of Angular](https://www.npmjs.com/package/n
 设计规范:  [Ant Design Mobile 设计指引](http://design.alipay.com/design/mobile/easy)
 
 ## 特性
+
 __NG-ZORRO-MOBILE UI 组件库目前支持 Angular ^6.0.0，__最新版 Angular 拥有相当完善的工具链，也极大的提高了运行速度，让组件的能力进一步提升。为了让开发者能够以最低的成本接入，组件的绝大部分内容已和 React 版本的 Ant Design Mobile 保持同步。 __目前组件数量已经覆盖 React 版本45个组件__（剩余的Listview 组件功能会通过 List 组件实现），组件的风格已与 Ant Design 最新版移动规范保持同步，组件的接口也尽量保持了与 Ant Design 的 React 版本一致（由于 Angular 的特性区别，某些组件的使用方式可能有所改变）。
 
 
@@ -27,6 +28,7 @@ __NG-ZORRO-MOBILE UI 组件库目前支持 Angular ^6.0.0，__最新版 Angular 
 
 
 ### Ionic
+
 One more thing，Ionic 作为 Angular 最活跃，最庞大的社区之一，为 Angular 的发展提供了不可磨灭的功劳。NG-ZORRO-MOBILE 将无缝支持 Ionic 4 ，详细接入步骤请参考[《在Ionic中使用》](http://ng.mobile.ant.design/#/docs/running-in-ionic/zh)。广大开发者们会让 NG-ZORRO-MOBILE 和 Ionic 碰撞出怎样的火花？我们共同期待！
 
 
@@ -35,6 +37,7 @@ One more thing，Ionic 作为 Angular 最活跃，最庞大的社区之一，为
 
 
 ## 实例赏析
+
 NG-ZORRO-MOBILE 目前已在阿里巴巴多个商业数据产品中使用：生意参谋、观星台、智慧门店等，每日经受__千万级 PV __的考验，更多应用场景等你来发掘！
 
 
@@ -43,6 +46,7 @@ NG-ZORRO-MOBILE 目前已在阿里巴巴多个商业数据产品中使用：生�
 
 
 ## 在线文档
+
 我们为每个组件都提供了清晰详细的文档，__每个代码示例展开后都可以在 __[stackblitz](https://stackblitz.com/edit/ng-zorro-antd-mobile-start?file=src/app/app.component.ts)__ 上直接快速编辑。__另外目前的文档系统完全由 markdown 生成，大家可以通过点击文档中的编辑按钮__快速提出对文档的修改建议__。
 
 
@@ -51,6 +55,7 @@ NG-ZORRO-MOBILE 目前已在阿里巴巴多个商业数据产品中使用：生�
 
 
 ## 代码质量
+
 测试的重要性不言而喻，动态语言如 JS 更甚。完备的测试，是项目完全上线，后期重构的基石。在代码质量方面，我们有较为严格的控制，目前有测试用例共460例，测试覆盖度达到了86%以上，后续会逐步提高测试用例覆盖度。
 
 
@@ -59,6 +64,7 @@ NG-ZORRO-MOBILE 目前已在阿里巴巴多个商业数据产品中使用：生�
 
 
 ## 关于开发者
+
 NG-ZORRO-MOBILE 由 阿里数据技术及产品部-终端技术 的小伙伴们开发完成，感谢团队成员：fisherspy、Guoyuanqiang、BronzeCui、sWhite01111、Chrisvy、3Fuyu 的辛苦付出。在开源准备中， NG-ZORRO Desktop 和 Ant Design Mobile 团队的小伙伴们给与了我们很大的帮助，感谢大家。
 
 单丝不成线，独木不成林，欢迎各位社区开发者加入我们，共同开发和维护 NG-ZORRO-MOBILE。由于组件整体功能十分复杂，难免有纰漏之出，欢迎提 ISSUE 和 PR 给我们，期待您的帮助，另附用户自助服务钉钉群。
