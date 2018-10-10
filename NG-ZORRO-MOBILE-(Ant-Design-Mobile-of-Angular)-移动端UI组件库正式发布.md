@@ -20,7 +20,7 @@ npm地址:  [NPM - Ant Design Mobile of Angular](https://www.npmjs.com/package/n
 
 ## 特性
 
-__NG-ZORRO-MOBILE UI 组件库目前支持 Angular ^6.0.0，__最新版 Angular 拥有相当完善的工具链，也极大的提高了运行速度，让组件的能力进一步提升。为了让开发者能够以最低的成本接入，组件的绝大部分内容已和 React 版本的 Ant Design Mobile 保持同步。 __目前组件数量已经覆盖 React 版本45个组件__（剩余的Listview 组件功能会通过 List 组件实现），组件的风格已与 Ant Design 最新版移动规范保持同步，组件的接口也尽量保持了与 Ant Design 的 React 版本一致（由于 Angular 的特性区别，某些组件的使用方式可能有所改变）。
+__NG-ZORRO-MOBILE UI 组件库目前支持 Angular ^6.0.0__，最新版 Angular 拥有相当完善的工具链，也极大的提高了运行速度，让组件的能力进一步提升。为了让开发者能够以最低的成本接入，组件的绝大部分内容已和 React 版本的 Ant Design Mobile 保持同步。 __目前组件数量已经覆盖 React 版本45个组件__（剩余的Listview 组件功能会通过 List 组件实现），组件的风格已与 Ant Design 最新版移动规范保持同步，组件的接口也尽量保持了与 Ant Design 的 React 版本一致（由于 Angular 的特性区别，某些组件的使用方式可能有所改变）。
 
 
 
