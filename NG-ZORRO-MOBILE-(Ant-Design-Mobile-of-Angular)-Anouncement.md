@@ -12,8 +12,11 @@ Responding to the need for mobile components in the Angular community, __now we 
 ## Resources
 
 GitHub             :   [NG-ZORRO/ng-zorro-antd-mobile](https://github.com/NG-ZORRO/ng-zorro-antd-mobile)
+
 WebSite           :   [Ant Design Mobile of Angular](http://ng.mobile.ant.design)
+
 npm package   :   [ng-zorro-antd-mobile](https://www.npmjs.com/package/ng-zorro-antd-mobile)
+
 design pattern :   [Ant Design Mobile design pattern](http://design.alipay.com/design/mobile/easy)
 
 ## Feature
