@@ -68,6 +68,6 @@ Currently, NG-ZORRO-MOBILE has more than 460 unit tests，above 86% code coverag
 
 NG-ZORRO-MOBILE is developed by Alibaba Data Technology And Product，thanks to：fisherspy、Guoyuanqiang、BronzeCui、sWhite01111、Chrisvy、3Fuyu. Also thanks to NG-ZORRO-DESKTOP Team and Ant Design Mobile of React Team for your professional assistance.
 
-Please join us to develop and maintain NG-ZORRO-MOBILE, you can contact us through [Github](https://github.com/NG-ZORRO/ng-zorro-antd-mobile) or [Gitter](https://img.alicdn.com/tfs/TB1YaJsg4TpK1RjSZR0XXbEwXXa-375-495.png).
+Please join us to develop and maintain NG-ZORRO-MOBILE, you can contact us through [Github](https://github.com/NG-ZORRO/ng-zorro-antd-mobile) or [Gitter](https://gitter.im/ng-zorro/ng-zorro-antd-mobile).
 
 Thank you!
