@@ -74,4 +74,4 @@ NG-ZORRO-MOBILE 由 阿里数据技术及产品部-终端技术 的小伙伴们�
 
 
 
-![qrcode.png | center | 375x495](https://img.alicdn.com/tfs/TB1YaJsg4TpK1RjSZR0XXbEwXXa-375-495.png "")
+![qrcode.png | center | 375x495](https://img.alicdn.com/tfs/TB1wFHYiPTpK1RjSZKPXXa3UpXa-1125-1485.jpg "")
